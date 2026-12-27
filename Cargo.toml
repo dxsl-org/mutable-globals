@@ -1,0 +1,18 @@
+[package]
+name = "mutable-globals"
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0 OR MIT"
+authors = ["DXSL"]
+description = "AST-based writable-global ownership inventory, lock-rank verifier, and drift gate for Rust kernels and embedded firmware"
+repository = "https://github.com/dxsl-org/mutable-globals"
+readme = "README.md"
+keywords = ["static-analysis", "kernel", "embedded", "audit", "ast"]
+categories = ["development-tools", "command-line-utilities"]
+
+[dependencies]
+syn = { version = "2", default-features = false, features = ["full", "visit", "parsing", "printing"] }
+proc-macro2 = { version = "1", features = ["span-locations"] }
+quote = "1"
+serde = { version = "1", features = ["derive"] }
+toml = "0.8"
